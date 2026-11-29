@@ -299,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0128-longest-consecutive-sequence) |
+| [2076-process-restricted-friend-requests](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
 |  |
 | ------- |
@@ -504,4 +505,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
