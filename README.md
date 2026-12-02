@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0792-number-of-matching-subsequences](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0792-number-of-matching-subsequences) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0884-uncommon-words-from-two-sentences) |
+| [1202-smallest-string-with-swaps](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Array
 |  |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-number-of-matching-subsequences](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0792-number-of-matching-subsequences) |
 | [0813-largest-sum-of-averages](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0813-largest-sum-of-averages) |
 | [1200-minimum-absolute-difference](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1200-minimum-absolute-difference) |
+| [1202-smallest-string-with-swaps](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1202-smallest-string-with-swaps) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1357-apply-discount-every-n-orders) |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0747-largest-number-at-least-twice-of-others](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0792-number-of-matching-subsequences](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0792-number-of-matching-subsequences) |
 | [1200-minimum-absolute-difference](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1200-minimum-absolute-difference) |
+| [1202-smallest-string-with-swaps](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1202-smallest-string-with-swaps) |
 | [2733-neither-minimum-nor-maximum](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/2733-neither-minimum-nor-maximum) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
@@ -198,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0496-next-greater-element-i) |
 | [0792-number-of-matching-subsequences](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0792-number-of-matching-subsequences) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0884-uncommon-words-from-two-sentences) |
+| [1202-smallest-string-with-swaps](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1357-apply-discount-every-n-orders) |
 | [3934-smallest-unique-subarray](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/3934-smallest-unique-subarray) |
 ## Math
@@ -303,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0128-longest-consecutive-sequence) |
+| [1202-smallest-string-with-swaps](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
 |  |
@@ -486,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0542-01-matrix](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0542-01-matrix) |
+| [1202-smallest-string-with-swaps](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1202-smallest-string-with-swaps) |
 ## Design
 |  |
 | ------- |
@@ -535,4 +541,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1201-ugly-number-iii) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
