@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0884-uncommon-words-from-two-sentences](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1202-smallest-string-with-swaps](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0566-reshape-the-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3360-stone-removal-game](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Union-Find
 |  |
 | ------- |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0143-reorder-list) |
 | [0321-create-maximum-number](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0321-create-maximum-number) |
 | [0496-next-greater-element-i](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0496-next-greater-element-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
