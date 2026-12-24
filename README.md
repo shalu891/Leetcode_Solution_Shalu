@@ -252,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0342-power-of-four) |
 | [0357-count-numbers-with-unique-digits](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0357-count-numbers-with-unique-digits) |
@@ -629,4 +630,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
