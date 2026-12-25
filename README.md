@@ -262,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0507-perfect-number) |
 | [0539-minimum-time-difference](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0539-minimum-time-difference) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/3360-stone-removal-game) |
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0389-find-the-difference) |
 | [0491-non-decreasing-subsequences](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0491-non-decreasing-subsequences) |
+| [0672-bulb-switcher-ii](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0672-bulb-switcher-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -545,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0542-01-matrix](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0542-01-matrix) |
+| [0672-bulb-switcher-ii](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1992-find-all-groups-of-farmland) |
@@ -602,6 +605,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/shalu891/Leetcode_Solution_Shalu/tree/master/1992-find-all-groups-of-farmland) |
